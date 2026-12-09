@@ -16,20 +16,34 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="{{ site.description }}">
+  {% assign search_title = site.title %}
+  {% if page.title and page.layout != 'home' %}
+    {% assign search_title = page.title | append: ' | ' | append: site.title %}
+  {% endif %}
+  <meta name="description" content="{{ site.description | escape }}">
   <meta name="author" content="{{ site.author }}">
-  <link rel="canonical" href="https://platonjy.github.io/platonjy/">
+  {% assign canonical_url = page.url | replace: '/index.html', '/' | prepend: 'https://platonjy.github.io' %}
+  <link rel="canonical" href="{{ canonical_url | escape }}">
   <meta name="keywords" content="국어,영어,수학,과학전문 입시학원">
-  <meta property="og:site_name" content="플라톤학원 홈페이지">
-  <meta property="og:description" content="국어,영어,수학,과학전문 입시학원">
-  <meta property="og:title" content="[플라톤학원 - 홈페이지] ">
-  <meta property="og:url" content="https://platonjy.github.io/">
-  <!-- 카카오톡 등 링크 미리보기 사진: assets/img/og-image.jpg -->
-  <meta property="og:image" content="https://platonjy.github.io/assets/img/og-image.jpg">
-  <link rel="icon" href="{{ site.baseurl }}/favicon.ico" type="image/x-icon">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:description" content="{{ site.description | escape }}">
+  <meta property="og:title" content="{{ search_title | escape }}">
+  <meta property="og:url" content="{{ canonical_url | escape }}">
+  {% if page.layout == 'home' %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": {{ site.title | jsonify }},
+      "url": {{ canonical_url | jsonify }}
+    }
+  </script>
+  {% endif %}
+  <meta property="og:image" content="https://platonjy.github.io/assets/img/logo.png">
+  <link rel="icon" href="/assets/img/favicon.png" type="image/png" sizes="96x96">
 
   
-  <title>{% if page.title %}{{ page.title | append: " | " | append: site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <title>{{ search_title | escape }}</title>
 
   <!-- Bootstrap core CSS -->
   <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
