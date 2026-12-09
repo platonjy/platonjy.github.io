@@ -12,7 +12,6 @@
 en: &DEFAULT_EN
   header:
     title: 전문적으로 가르치고, 결과로 증명합니다.
-    subtitle: 플라톤학원 진영캠퍼스
     button: 더 알아보기
     buttonlink: "#about"
   logo:
@@ -32,7 +31,7 @@ en: &DEFAULT_EN
 
   about:
     title: 원탑학원 소개
-    text: 플라톤학원 진영캠퍼스의 새 이름
+    text: About ONE-TOP ACADEMY
     body: >
       <strong>예비중(고), 중·고등부를 위한 국어·영어·수학·과학 전문 입시학원</strong><br>
       창원까지 가지 않아도 됩니다!  

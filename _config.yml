@@ -23,7 +23,7 @@ baseurl: "/platonjy" # the subpath of your site, e.g. /blog
 
 title      : 원탑학원
 email      : #this is also the email contact forms will go to
-description: "김해 진영 중·고등부 국어·영어·수학·과학 전문학원 원탑학원 (구 플라톤학원, 플라톤학원 진영캠퍼스)"
+description: "김해 진영 중·고등부 국어·영어·수학·과학 전문학원 원탑학원"
 author     : 원탑학원
 # logo:     #optional, defaults to site title
   # path: assets\img\clients\creative-market.jpg
