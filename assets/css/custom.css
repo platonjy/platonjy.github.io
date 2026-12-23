@@ -256,3 +256,9 @@ header.masthead .logo-header {
   font-size: 0.85em;
   margin-right: 5px;
 }
+
+/* 한글이 단어 중간에서 줄바꿈되지 않도록 */
+body {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
