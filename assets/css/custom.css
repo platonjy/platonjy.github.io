@@ -262,3 +262,8 @@ body {
   word-break: keep-all;
   overflow-wrap: break-word;
 }
+
+/* 소개: 제목과 본문 사이 여백 줄이기 */
+#about h3.section-subheading {
+  margin-bottom: 0;
+}
