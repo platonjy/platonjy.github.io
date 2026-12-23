@@ -24,7 +24,7 @@
   <meta name="author" content="{{ site.author }}">
   {% assign canonical_url = page.url | replace: '/index.html', '/' | prepend: 'https://platonjy.github.io' %}
   <link rel="canonical" href="{{ canonical_url | escape }}">
-  <meta name="keywords" content="국어,영어,수학,과학전문 입시학원">
+  <meta name="keywords" content="원탑학원,진영 학원,김해 진영,플라톤학원,ASK배움학원,국어,영어,수학,과학,입시학원">
   <meta property="og:site_name" content="{{ site.title | escape }}">
   <meta property="og:description" content="{{ site.description | escape }}">
   <meta property="og:title" content="{{ search_title | escape }}">
@@ -35,6 +35,7 @@
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": {{ site.title | jsonify }},
+      "alternateName": ["진영 원탑학원", "ONE-TOP ACADEMY"],
       "url": {{ canonical_url | jsonify }}
     }
   </script>
@@ -66,7 +67,7 @@
   <!-- Custom styles for this theme -->
   <!--<link href="assets/css/agency.min.css" rel="stylesheet">-->
   <link href="assets/css/agency.css?v={{ site.time | date: '%Y%m%d%H%M%S' }}" rel="stylesheet" />
-  <link href="assets/css/raonphil.css?v={{ site.time | date: '%Y%m%d%H%M%S' }}" rel="stylesheet" />
+  <link href="assets/css/custom.css?v={{ site.time | date: '%Y%m%d%H%M%S' }}" rel="stylesheet" />
   
 
   <!-- Page container change top padding when nav shrinks -->

@@ -33,17 +33,17 @@ en: &DEFAULT_EN
     title: 원탑학원 소개
     text: About ONE-TOP ACADEMY
     body: >
-      <strong>예비중(고), 중·고등부를 위한 국어·영어·수학·과학 전문 입시학원</strong><br>
-      창원까지 가지 않아도 됩니다!  
-      진영에서 학생들의 진학 성공을 책임져 온 <b>원탑학원</b>이
-      오랜 경험과 노하우로 입시 전략을 함께합니다.<br>
-      원탑학원은 예비중(고), 중등부, 고등부를 대상으로
-      국어, 영어, 수학, 과학 전 과목을 전문적으로 지도하는 입시 전문 학원입니다.<br>
-      교육에 대한 열정을 지닌 과목별 원장님들과 선생님들이  
-      최적화된 강의를 제공합니다.
+      <strong>새로운 시작, 더 높은 목표! 원탑학원!</strong><br>
+      플라톤학원과 ASK배움학원이 하나 되어 새롭게 출발하는 <b>원탑학원</b>입니다.<br><br>
+      초등 5~6학년부터 중등부, 고등부 및 고3까지 국어·영어·과학 단과 및 종합반을 운영하는 입시 전문 학원입니다.<br><br>
+      최고의 강사진과 체계적인 학습 관리로 학생 개개인의 실력 향상과 목표 달성을 위해 최선을 다하겠습니다.<br><br>
+      학생의 작은 목소리에도 귀 기울이고, 학부모님과 소통하며 시작부터 결과까지 책임지는 교육을 실천하겠습니다.<br><br>
+      진심으로 가르치고, 실력으로 증명하고, 결과로 보답하겠습니다.<br><br>
+      <strong>진영 최고의 입시 전문 학원을 향한 도전!</strong><br>
+      <strong>원탑학원, 학생의 가능성을 최고로 만듭니다!</strong>
     section: about
     recruit_targets_title: 모집 대상
-    recruit_targets: 예비중(고), 중등부, 고등부
+    recruit_targets: 초등 5~6학년, 중등부, 고등부(고3 포함)
 
     subjects_title: 개설 과목
     subjects: 국어, 영어, 수학, 과학
@@ -96,9 +96,6 @@ en: &DEFAULT_EN
 
   footer:
     legal: "Privacy Policy"
-#    social:
-#      - url: https://www.youtube.com/@raonphill
-#        icon: "fab fa-youtube"
 en-US:
   <<: *DEFAULT_EN
 en-CA:

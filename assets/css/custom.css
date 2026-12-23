@@ -188,18 +188,18 @@ header.masthead {
   padding: 40px 0 30px; /* 위아래 여백 최소화 */
 }
 
-header.masthead img {
-  height: 180px;
-  margin-top: 20px;
-  margin-bottom: 20px;
+header.masthead .logo-header {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 120px;
+  margin: 12px 0 16px;
 }
 
 @media (min-width: 768px) {
-	header.masthead img {
-	  height: 200px;
-	  margin-top: 20px;
-	  margin-bottom: 20px;
-	}	
+  header.masthead .logo-header {
+    max-height: 160px;
+  }
 }
 /* 시간표 목록 이미지: 테마의 최대 폭(400px) 제한 해제 → 칸 너비만큼 크게 */
 #portfolio .portfolio-item .portfolio-link {
