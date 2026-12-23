@@ -93,6 +93,61 @@ strong, b, h1, h2, h3, h4, h5, h6 {
   pointer-events: none;
 }
 
+.about-intro {
+  max-width: 42rem;
+  margin-inline: auto;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #dce1e6;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.about-intro p {
+  color: #414b56;
+  line-height: 1.85;
+  margin: 0 0 1.25rem;
+  text-wrap: pretty;
+}
+
+.about-intro p:first-child,
+.about-intro p:last-child {
+  text-align: center;
+  text-wrap: balance;
+}
+
+.about-intro p:first-child {
+  margin-bottom: 2rem;
+}
+
+.about-intro strong {
+  display: block;
+  color: #203b57;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+
+.about-intro p:first-child strong {
+  font-size: clamp(1.25rem, 3vw, 1.65rem);
+  margin-bottom: .65rem;
+}
+
+.about-intro span {
+  display: block;
+  margin-top: .75rem;
+}
+
+.about-intro p:last-child {
+  margin: 2rem 0 0;
+}
+
+.about-intro p:last-child strong:first-of-type {
+  margin: 1.25rem 0 .3rem;
+}
+
+.about-intro p:last-child strong:last-child {
+  font-size: clamp(1.1rem, 2.4vw, 1.35rem);
+}
+
 .about-text {
   font-size: 1.2rem;
   font-weight: 400;
