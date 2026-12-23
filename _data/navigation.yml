@@ -19,10 +19,10 @@ en: &DEFAULT_EN
       section: about
     - title: 위치
       section: location
-    - title: 문의
-      url: https://talk.naver.com/ct/wzin2by?frm=mnmb
     - title: 블로그
       url: https://blog.naver.com/platon2022
+    - title: 문의
+      url: https://talk.naver.com/ct/wzin2by?frm=mnmb
 en-US:
   <<: *DEFAULT_EN
 en-CA:
