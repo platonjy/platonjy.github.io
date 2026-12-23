@@ -12,6 +12,7 @@
 en: &DEFAULT_EN
   header:
     title: 전문적으로 가르치고, 결과로 증명합니다.
+    text: 원탑학원
     button: 더 알아보기
     buttonlink: "#about"
   logo:
@@ -91,6 +92,13 @@ en: &DEFAULT_EN
 
   footer:
     legal: "Privacy Policy"
+    social:
+      - url: https://blog.naver.com/platon2022
+        icon: "fas fa-blog"
+        title: "원탑학원 블로그"
+#    social:
+#      - url: https://www.youtube.com/@raonphill
+#        icon: "fab fa-youtube"
 en-US:
   <<: *DEFAULT_EN
 en-CA:

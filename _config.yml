@@ -15,7 +15,7 @@
 #remote_theme: raviriley/agency-jekyll-theme
 
 url    : "https://platonjy.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-baseurl: "" # the subpath of your site, e.g. /blog
+baseurl: "/platonjy" # the subpath of your site, e.g. /blog
 
 #url    : "" # the base hostname & protocol for your site, e.g. http://example.com
 #baseurl: "" # the subpath of your site, e.g. /blog
@@ -23,7 +23,7 @@ baseurl: "" # the subpath of your site, e.g. /blog
 
 title      : 원탑학원
 email      : #this is also the email contact forms will go to
-description: "김해 진영 원탑학원 | 초등 5~6학년부터 고3까지 국어·영어·수학·과학 단과·종합반 입시 전문학원. 최고의 강사진과 체계적인 학습 관리로 시작부터 결과까지 책임집니다."
+description: "김해 진영 중·고등부 국어·영어·수학·과학 전문학원 원탑학원"
 author     : 원탑학원
 # logo:     #optional, defaults to site title
   # path: assets\img\clients\creative-market.jpg

@@ -139,7 +139,7 @@ strong, b, h1, h2, h3, h4, h5, h6 {
 .raon-image-modal {
   display: none;
   position: fixed;
-  z-index: 110 !important;
+  z-index: 1060 !important; /* 상단 메뉴바(1030)보다 위 */
   left: 0;
   top: 0;
   width: 100%;
@@ -161,7 +161,7 @@ strong, b, h1, h2, h3, h4, h5, h6 {
 }
 
 .raon-modal-close {
-  z-index: 111 !important;
+  z-index: 1061 !important;
   position: absolute;
   top: 20px;
   right: 30px;
@@ -188,18 +188,18 @@ header.masthead {
   padding: 40px 0 30px; /* 위아래 여백 최소화 */
 }
 
-header.masthead .logo-header {
-  width: auto;
-  height: auto;
-  max-width: 100%;
-  max-height: 120px;
-  margin: 12px 0 16px;
+header.masthead img {
+  height: 180px;
+  margin-top: 20px;
+  margin-bottom: 20px;
 }
 
 @media (min-width: 768px) {
-  header.masthead .logo-header {
-    max-height: 160px;
-  }
+	header.masthead img {
+	  height: 200px;
+	  margin-top: 20px;
+	  margin-bottom: 20px;
+	}	
 }
 /* 시간표 목록 이미지: 테마의 최대 폭(400px) 제한 해제 → 칸 너비만큼 크게 */
 #portfolio .portfolio-item .portfolio-link {
@@ -257,17 +257,14 @@ header.masthead .logo-header {
   margin-right: 5px;
 }
 
-/* 한글이 단어 중간에서 줄바꿈되지 않도록 */
-body {
-  word-break: keep-all;
-  overflow-wrap: break-word;
+/* 공지·시간표·소개·위치 섹션 여백을 소개 섹션 기준으로 통일 */
+section.page-section {
+  padding-top: 3rem !important;    /* 소개: pt-5 */
+  padding-bottom: 1.5rem !important; /* 소개: pb-4 */
 }
-
-/* 섹션 제목과 본문 사이 여백 통일 (테마 기본 75px → 45px) */
-h3.section-subheading {
-  margin-bottom: 45px;
+section.page-section h3.section-subheading {
+  margin-bottom: 45px;              /* 소개: 21px + 제목줄 mb-4 24px */
 }
-/* 소개는 제목 줄에 mb-4(24px)가 더 있어 합계 45px로 맞춤 */
-#about h3.section-subheading {
+section#about h3.section-subheading {
   margin-bottom: 21px;
 }
