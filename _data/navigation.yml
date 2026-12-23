@@ -21,6 +21,7 @@ en: &DEFAULT_EN
       section: location
     - title: 블로그
       url: https://blog.naver.com/platon2022
+      new_tab: true
     - title: 문의
       url: https://talk.naver.com/ct/wzin2by?frm=mnmb
 en-US:

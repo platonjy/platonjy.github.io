@@ -16,7 +16,7 @@
           {% for link in site.data.navigation[site.locale].nav %}
             <li class="nav-item mx-2">
               {%- if link.url -%}
-                <a class="nav-link js-scroll-trigger" href="{{ link.url }}">{{ link.title }}</a>
+                <a class="nav-link js-scroll-trigger" href="{{ link.url }}"{% if link.new_tab %} target="_blank" rel="noopener"{% endif %}>{{ link.title }}</a>
               {%- elsif link.section -%}
                 <a class="nav-link js-scroll-trigger" href="#{{ link.section }}">{{ link.title }}</a>
               {%- else -%}
@@ -28,7 +28,7 @@
           {% for link in site.data.navigation.nav %}
             <li class="nav-item mx-2">
               {%- if link.url -%}
-                <a class="nav-link js-scroll-trigger" href="{{ link.url }}">{{ link.title }}</a>
+                <a class="nav-link js-scroll-trigger" href="{{ link.url }}"{% if link.new_tab %} target="_blank" rel="noopener"{% endif %}>{{ link.title }}</a>
               {%- elsif link.section -%}
                 <a class="nav-link js-scroll-trigger" href="#{{ link.section }}">{{ link.title }}</a>
               {%- else -%}
