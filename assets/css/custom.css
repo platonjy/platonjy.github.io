@@ -263,7 +263,11 @@ body {
   overflow-wrap: break-word;
 }
 
-/* 소개: 제목과 본문 사이 여백 줄이기 */
+/* 섹션 제목과 본문 사이 여백 통일 (테마 기본 75px → 30px) */
+h3.section-subheading {
+  margin-bottom: 30px;
+}
+/* 소개는 제목 줄에 mb-4(24px)가 더 있어 합계 30px로 맞춤 */
 #about h3.section-subheading {
-  margin-bottom: 0;
+  margin-bottom: 6px;
 }
