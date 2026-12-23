@@ -3,57 +3,40 @@
 {% assign copyright_start = 2025 %}
 {% assign copyright_now = 'now' | date: "%Y" | plus: 0 %}
 {% if copyright_now > copyright_start %}{% capture copyright_years %}{{ copyright_start }}–{{ copyright_now }}{% endcapture %}{% else %}{% assign copyright_years = copyright_start %}{% endif %}
+{% if site.locale and site.locale != "" and site.locale != nil %}
+  {% assign footer_social = site.data.sitetext[site.locale].footer.social %}
+{% else %}
+  {% assign footer_social = site.data.sitetext.footer.social %}
+{% endif %}
 <footer class="footer" id="footer" style="background-color: #212529;">
   <div class="container">
-    {% if site.locale and site.locale != "" and site.locale != nil %}
     <div class="row align-items-center justify-content-center">
-      <div class="col-12 text-center">
-        <span class="copyright text-light"
-          >Copyright &copy; {{ copyright_years }} {{ site.title }}.<span class="copyright-rights"> All rights reserved.</span></span
-        >
-      </div>
       <!-- Social Media (sitetext.yml 의 footer.social 이 있을 때만 표시) -->
-      {% if site.data.sitetext[site.locale].footer.social %}
+      {% if footer_social %}
       <div class="col-12 text-center">
         <ul class="list-inline social-buttons">
-          {% for link in site.data.sitetext[site.locale].footer.social %}
+          {% for link in footer_social %}
           <li class="list-inline-item">
             {% if link.url %}
+            {% if link.icon == "naver-blog" %}
+            <a class="naver-blog-link" href="{{ link.url }}" target="_blank" rel="noopener" title="{{ link.title }}" aria-label="{{ link.title }}">blog</a>
+            {% else %}
             <a href="{{ link.url }}" target="_blank" rel="noopener" title="{{ link.title }}" aria-label="{{ link.title }}">
               {% if link.icon %}<i class="{{ link.icon }}"></i>{% endif %}
             </a>
+            {% endif %}
             {% endif %}
           </li>
           {% endfor %}
         </ul>
       </div>
       {% endif %}
-    </div>
-    {% else %}
-    <div class="row align-items-center justify-content-center">
       <div class="col-12 text-center">
         <span class="copyright text-light"
           >Copyright &copy; {{ copyright_years }} {{ site.title }}.<span class="copyright-rights"> All rights reserved.</span></span
         >
       </div>
-      <!-- Social Media (sitetext.yml 의 footer.social 이 있을 때만 표시) -->
-      {% if site.data.sitetext.footer.social %}
-      <div class="col-12 text-center">
-        <ul class="list-inline social-buttons">
-          {% for link in site.data.sitetext.footer.social %}
-          <li class="list-inline-item">
-            {% if link.url %}
-            <a href="{{ link.url }}" target="_blank" rel="noopener" title="{{ link.title }}" aria-label="{{ link.title }}">
-              {% if link.icon %}<i class="{{ link.icon }}"></i>{% endif %}
-            </a>
-            {% endif %}
-          </li>
-          {% endfor %}
-        </ul>
-      </div>
-      {% endif %}
     </div>
-    {% endif %}
   </div>
 </footer>
 {% if page.layout == "page" %}

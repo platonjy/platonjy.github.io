@@ -94,7 +94,7 @@ en: &DEFAULT_EN
     legal: "Privacy Policy"
     social:
       - url: https://blog.naver.com/platon2022
-        icon: "fas fa-blog"
+        icon: "naver-blog"
         title: "원탑학원 블로그"
 #    social:
 #      - url: https://www.youtube.com/@raonphill

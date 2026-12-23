@@ -268,3 +268,22 @@ section.page-section h3.section-subheading {
 section#about h3.section-subheading {
   margin-bottom: 21px;
 }
+
+/* 바닥글 네이버 블로그 마크 */
+ul.social-buttons li a.naver-blog-link {
+  width: auto;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 17px;
+  background-color: #03c75a;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 34px;
+  letter-spacing: -0.3px;
+}
+ul.social-buttons li a.naver-blog-link:hover {
+  background-color: #02a94c;
+  color: #fff;
+}
