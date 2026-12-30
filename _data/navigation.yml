@@ -13,15 +13,12 @@ en: &DEFAULT_EN
   nav:
     - title: 공지
       section: news
-    - title: 시간표
-      section: portfolio
+    - title: 주요강사
+      section: teachers
     - title: 소개
       section: about
     - title: 위치
       section: location
-    - title: 블로그
-      url: https://blog.naver.com/platon2022
-      new_tab: true
     - title: 문의
       url: https://talk.naver.com/ct/wzin2by?frm=mnmb
 en-US:

@@ -1,0 +1,47 @@
+{% comment %} 강사소개 내용은 edit/teachers.yml 에서 수정하세요 {% endcomment %}
+{% assign teachers_page = site.pages | where: "path", "edit/teachers.yml" | first %}
+{% assign teachers_text = site.data.sitetext[site.locale].teachers %}
+
+<section class="page-section" id="{{ teachers_text.section | default: "teachers" }}">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 text-center">
+        <h2 class="section-heading text-uppercase">{{ teachers_text.title }}</h2>
+        <h3 class="section-subheading text-muted">{{ teachers_text.text }}</h3>
+      </div>
+    </div>
+
+    <div class="row justify-content-center teacher-list">
+      {% for teacher in teachers_page.teachers %}
+        <div class="col-lg-4 col-12 mb-4 teacher-item">
+          <div class="teacher-card">
+            <div class="teacher-board">
+              {% if teacher.badge %}
+                <p class="teacher-badge"><i class="fas fa-award"></i> {{ teacher.badge }}</p>
+              {% endif %}
+              <p class="teacher-headline">{{ teacher.headline }}</p>
+              <div class="teacher-copy">
+                {% if teacher.intro %}
+                  <p class="teacher-intro">“{{ teacher.intro }}”</p>
+                {% endif %}
+              </div>
+              <h4 class="teacher-name"><span class="teacher-subject">{{ teacher.subject }}</span>{{ teacher.name }}</h4>
+            </div>
+            <div class="teacher-body">
+              {% for block in teacher.blocks %}
+                <div class="teacher-block">
+                  <h5>{{ block.title }}</h5>
+                  <ul>
+                    {% for item in block.items %}
+                      <li>{{ item }}</li>
+                    {% endfor %}
+                  </ul>
+                </div>
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

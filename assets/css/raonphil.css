@@ -1,3 +1,26 @@
+/* 학원명 글꼴: "원탑학원" 글자가 든 파일만 불러옴 */
+@font-face {
+  font-family: 'Pretendard Variable';
+  src: url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.90.woff2') format('woff2');
+  font-weight: 45 920;
+  font-display: block;
+  unicode-range: U+C6D0;
+}
+@font-face {
+  font-family: 'Pretendard Variable';
+  src: url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.84.woff2') format('woff2');
+  font-weight: 45 920;
+  font-display: block;
+  unicode-range: U+D0D1;
+}
+@font-face {
+  font-family: 'Pretendard Variable';
+  src: url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.88.woff2') format('woff2');
+  font-weight: 45 920;
+  font-display: block;
+  unicode-range: U+D559;
+}
+
 @font-face {
   font-family: 'Hakgyoansim OTF R';
   src: url('font/HakgyoansimDunggeunmisoOTF-R-KO.woff2') format('woff2'),
@@ -233,28 +256,9 @@ header.masthead img {
   margin-bottom: 1rem;
 }
 
-/* 하단 저작권: 휴대폰에서는 "All rights reserved." 를 다음 줄로 */
+/* 하단 저작권 */
 .footer span.copyright {
   line-height: 1.8;
-}
-@media (max-width: 575px) {
-  .copyright-rights {
-    display: block;
-  }
-}
-
-/* 위치 섹션 전화번호: 누르면 전화 연결 */
-.tel-link {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.tel-link:hover {
-  color: #3399ff;
-}
-.tel-link i {
-  font-size: 0.85em;
-  margin-right: 5px;
 }
 
 /* 공지·시간표·소개·위치 섹션 여백을 소개 섹션 기준으로 통일 */
@@ -273,4 +277,297 @@ section#about h3.section-subheading {
 @media (max-width: 400px) {
   #mainNav .navbar-brand { margin-right: 8px; }
   #mainNav .navbar-nav .nav-item { margin-left: 4px !important; margin-right: 4px !important; }
+}
+
+
+/* 강사소개 카드: 위쪽 광고판 + 아래쪽 내용 */
+.teacher-card {
+  height: 100%;
+  overflow: hidden;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(12, 35, 75, 0.16);
+  word-break: keep-all;
+}
+.teacher-board {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(150deg, #24406b 0%, #0b162b 75%);
+}
+.teacher-board p {
+  margin: 0;
+}
+/* 과목 + 이름: 항상 한 줄 */
+.teacher-name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 1.25rem;
+  margin: 0;
+  border-top: 1px solid rgba(230, 201, 138, 0.45);
+  font-size: 2.3rem;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+@media (max-width: 374px), (min-width: 992px) and (max-width: 1199px) {
+  .teacher-name { font-size: 1.9rem; }
+}
+.teacher-subject {
+  padding: 3px 9px;
+  margin-right: 0.6rem;
+  border: 1px solid #e6c98a;
+  border-radius: 4px;
+  color: #e6c98a;
+  font-size: 0.95rem;
+}
+.teacher-headline {
+  font-family: 'Hakgyoansim Dunggeunmiso TTF B', sans-serif;
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: #a9c4e8;
+}
+/* 광고 문장: 남은 공간의 가운데 */
+.teacher-copy {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0 1.1rem;
+}
+.teacher-board .teacher-intro {
+  margin: auto 0;
+  font-family: 'Hakgyoansim Dunggeunmiso TTF B', sans-serif;
+  font-size: 1.85rem;
+  line-height: 1.3;
+  text-wrap: balance;
+  color: #e6c98a;
+}
+.teacher-board .teacher-badge {
+  align-self: center;
+  padding: 0.35rem 1rem;
+  margin-bottom: 0.9rem;
+  border-radius: 4px;
+  background-color: #e6c98a;
+  font-family: 'Hakgyoansim Dunggeunmiso TTF B', sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.4;
+  color: #0b162b;
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .teacher-board .teacher-intro { font-size: 1.55rem; }
+  .teacher-board .teacher-badge { padding: 0.35rem 0.6rem; font-size: 0.95rem; }
+}
+@media (max-width: 400px) {
+  .teacher-board .teacher-badge { padding: 0.35rem 0.6rem; font-size: 0.95rem; }
+}
+.teacher-body {
+  padding: 1.5rem;
+}
+.teacher-block + .teacher-block {
+  margin-top: 1.25rem;
+}
+.teacher-block h5 {
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.6rem;
+  border-bottom: 2px solid #0b162b;
+  color: #0b162b;
+}
+.teacher-block ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+/* PC: 세 카드의 소제목 높이를 나란히 맞춤 */
+@media (min-width: 992px) {
+  .teacher-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .teacher-list .teacher-item {
+    max-width: none;
+  }
+  .teacher-item,
+  .teacher-card {
+    display: grid;
+    grid-row: span 6;
+    grid-template-rows: subgrid;
+  }
+  .teacher-body {
+    display: contents;
+  }
+  .teacher-block {
+    padding: 1.5rem 1.5rem 0;
+  }
+  .teacher-block:last-child {
+    padding-bottom: 1.5rem;
+  }
+  .teacher-block + .teacher-block {
+    margin-top: 0;
+  }
+}
+
+section.page-section h3.section-subheading {
+  font-style: normal;
+}
+
+/* 학원명 글꼴 */
+#mainNav .navbar-brand,
+header.masthead .intro-text .intro-heading {
+  font-family: "Pretendard Variable", Pretendard, "Malgun Gothic", sans-serif;
+}
+
+/* 메뉴 파란색은 지금 보고 있는 섹션에만 (누른 뒤 남는 강조 제거) */
+#mainNav .navbar-nav .nav-item .nav-link:not(.active):hover,
+#mainNav .navbar-nav .nav-item .nav-link:not(.active):focus {
+  color: #fff;
+}
+@media (hover: hover) {
+  #mainNav .navbar-nav .nav-item .nav-link:not(.active):hover {
+    opacity: 0.75;
+  }
+}
+
+/* 휴대폰: 학원명과 메뉴를 한 줄로 */
+@media (max-width: 575px) {
+  #mainNav > .container {
+    flex-wrap: nowrap;
+    padding: 0 12px;
+  }
+  #mainNav .navbar-brand {
+    margin-right: 6px;
+    font-size: 17px;
+    white-space: nowrap;
+  }
+  #mainNav .navbar-nav .nav-item {
+    margin-left: 1vw !important;
+    margin-right: 1vw !important;
+  }
+  #mainNav .navbar-nav .nav-item .nav-link {
+    padding-left: 0;
+    padding-right: 0;
+    font-size: clamp(12px, 3.7vw, 16px);
+    letter-spacing: 0 !important;
+    white-space: nowrap;
+  }
+}
+
+/* 첫 화면 */
+header.masthead {
+  background: #e8eef6;
+}
+header.masthead .intro-text .logo-header {
+  height: 180px;
+  margin: 20px 0 16px;
+}
+header.masthead .intro-text .intro-heading {
+  margin-bottom: 12px;
+  font-size: 40px;
+  line-height: 1.25;
+  color: #142440;
+}
+header.masthead .intro-text .intro-lead-in {
+  margin-bottom: 28px;
+  line-height: 1.4;
+  font-style: normal;
+  color: #405574;
+}
+header.masthead .intro-text p {
+  margin: 0;
+  line-height: inherit;
+}
+header.masthead .btn-primary {
+  border-color: #173e78;
+  border-radius: 6px;
+  background-color: #173e78;
+}
+header.masthead .btn-primary:hover,
+header.masthead .btn-primary:focus,
+header.masthead .btn-primary:active {
+  border-color: #20519b !important;
+  background-color: #20519b !important;
+}
+@media (max-width: 575px) {
+  header.masthead .intro-text { padding-top: 50px; }
+}
+@media (min-width: 768px) {
+  header.masthead .intro-text .logo-header { height: 240px; }
+  header.masthead .intro-text .intro-heading { font-size: 70px; }
+  header.masthead .intro-text .intro-lead-in { font-size: 34px; }
+}
+
+/* 섹션 공통 제목·배경 */
+section.page-section.bg-light {
+  background-color: #f5f7fa !important;
+}
+section.page-section h2.section-heading {
+  margin-bottom: 8px;
+  font-size: 32px;
+  font-weight: 700;
+  color: #182235;
+}
+section.page-section h2.section-heading p,
+section.page-section h3.section-subheading p {
+  margin: 0;
+  line-height: inherit;
+}
+section.page-section h3.section-subheading {
+  margin-bottom: 32px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* 푸터: 휴대폰은 로고·번호 아래에 저작권, PC는 한 줄 */
+.footer-line {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  text-align: center;
+}
+.quick-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+@media (max-width: 767px) {
+  .quick-links {
+    width: 100%;
+    padding-bottom: 16px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  }
+}
+@media (min-width: 768px) {
+  .footer-line {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+.quick-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background-color: #3b6fb5;
+  color: #fff;
+  font-size: 14px;
+}
+.quick-naver {
+  background-color: #03c75a;
+}
+.quick-tel,
+.quick-tel:hover {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-family: 'Hakgyoansim Dunggeunmiso TTF B', sans-serif;
+  font-size: 18px;
+  text-decoration: none;
 }
